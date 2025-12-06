@@ -1,4 +1,5 @@
 
+```
 fastapi-clean-architecture/
 │
 ├── app/                                 # корень приложения
@@ -95,3 +96,4 @@ fastapi-clean-architecture/
 ├── Dockerfile
 └── README.md
 
+```
